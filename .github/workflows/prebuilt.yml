@@ -70,7 +70,7 @@ jobs:
       # No "[skip ci]" here: Cloudflare has to build this commit to deploy it.
       - name: Commit the new artifacts
         if: steps.check.outputs.stale == 'true'
-        uses: stefanzweifel/git-auto-commit-action@v5
+        uses: stefanzweifel/git-auto-commit-action@v6
         with:
           commit_message: "chore: rebuild the prebuilt Worker and client"
           file_pattern: "prebuilt"
