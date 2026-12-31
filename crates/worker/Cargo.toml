@@ -10,7 +10,7 @@ crate-type = ["cdylib"]
 
 [dependencies]
 scrov-app = { path = "../app" }
-worker = "0.9"
+worker = "0.10"
 
 [package.metadata.wasm-pack.profile.release]
 wasm-opt = false
